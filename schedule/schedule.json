@@ -51,8 +51,11 @@
       "hours": "11:00〜15:00"
     },
     "2026-12-07": {
-      "status": "open",
-      "hours": "11:00〜14:30"
+      "status": "event",
+      "hours": "11:00〜14:30",
+      "label": "🌼\n花マル便",
+      "url": "./hanamaru/",
+      "headline": "11:00〜14:30"
     },
     "2026-12-08": {
       "status": "open",

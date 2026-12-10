@@ -225,7 +225,8 @@
       "hours": "11:00〜14:30"
     },
     "2026-12-10": {
-      "status": "closed"
+      "status": "open",
+      "hours": "11:00〜14:30"
     },
     "2026-12-17": {
       "status": "closed"

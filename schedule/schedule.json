@@ -93,8 +93,10 @@
       "status": "closed"
     },
     "2026-12-18": {
-      "status": "event",
-      "label": "🌹"
+      "status": "open",
+      "label": "🌹",
+      "hours": "11:00〜14:30",
+      "headline": "11:00〜14:30"
     },
     "2026-12-19": {
       "status": "open",

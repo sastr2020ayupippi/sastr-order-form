@@ -249,6 +249,16 @@
       "label": "🌸\n御節WS",
       "url": "./osechi/",
       "headline": "お花の御節WS 10:00〜12:00"
+    },
+    "2026-12-24": {
+      "status": "open",
+      "hours": "11:00〜14:30"
+    },
+    "2026-12-27": {
+      "status": "closed"
+    },
+    "2026-12-31": {
+      "status": "closed"
     }
   },
   "announcements": [

@@ -237,9 +237,27 @@
     },
     "2026-12-17": {
       "status": "closed"
+    },
+    "2026-12-28": {
+      "status": "event",
+      "label": "🌸\n御節WS",
+      "url": "./osechi/",
+      "headline": "お花の御節WS 10:00〜12:00"
+    },
+    "2026-12-29": {
+      "status": "event",
+      "label": "🌸\n御節WS",
+      "url": "./osechi/",
+      "headline": "お花の御節WS 10:00〜12:00"
     }
   },
   "announcements": [
+    {
+      "title": "🌸 お花の御節ワークショップ｜募集案内",
+      "description": "12/28（月）・29（火）10:00〜12:00｜各日4名｜12/27（日）20:00〆切",
+      "url": "./osechi/",
+      "visible": true
+    },
     {
       "title": "🌼 花カラハジマル便",
       "description": "12/7（月）・12/21（月）｜詳細はこちら",

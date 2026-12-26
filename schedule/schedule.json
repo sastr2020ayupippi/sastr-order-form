@@ -129,7 +129,9 @@
       "hours": "11:00〜14:30"
     },
     "2026-12-30": {
-      "status": "closed"
+      "status": "closed",
+      "label": "予約受取のみ",
+      "headline": "ご予約のお花のお受け取りのみ（通常の店頭販売はお休み）"
     },
     "2027-01-01": {
       "status": "closed"
@@ -241,15 +243,17 @@
     },
     "2026-12-28": {
       "status": "event",
-      "label": "🌸\n御節WS",
+      "label": "店頭販売\n10〜14時\n🌸御節WS",
       "url": "./osechi/",
-      "headline": "お花の御節WS 10:00〜12:00"
+      "headline": "店頭販売 10:00〜14:00／お花の御節WS 10:00〜12:00",
+      "hours": "10:00〜14:00"
     },
     "2026-12-29": {
       "status": "event",
-      "label": "🌸\n御節WS",
+      "label": "店頭販売\n10〜14時\n🌸御節WS",
       "url": "./osechi/",
-      "headline": "お花の御節WS 10:00〜12:00"
+      "headline": "店頭販売 10:00〜14:00／お花の御節WS 10:00〜12:00",
+      "hours": "10:00〜14:00"
     },
     "2026-12-24": {
       "status": "open",
@@ -260,7 +264,9 @@
       "status": "closed"
     },
     "2026-12-31": {
-      "status": "closed"
+      "status": "closed",
+      "label": "予約受取のみ",
+      "headline": "ご予約のお花のお受け取りのみ（通常の店頭販売はお休み）"
     }
   },
   "announcements": [
@@ -274,7 +280,7 @@
       "title": "🌼 花カラハジマル便",
       "description": "12/7（月）・12/21（月）｜詳細はこちら",
       "url": "./hanamaru/",
-      "visible": true
+      "visible": false
     }
   ]
 }
